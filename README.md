@@ -93,6 +93,8 @@ If you have something you feel could be interesting to share with the rest of th
 
 📁 [ECS](https://codeberg.org/m0tholith/c3-ecs) - Entity-Component-System module written in C3 *[bumped 2025-11-14]*
 
+📁 [mobee](https://github.com/helioscout/mobee) - Easy to use entity component system crafted with C3 *[bumped 2026-12-08]*
+
 📁 [VT100 Parser](https://github.com/konimarti/vt100.c3l) - VT100 Parser for escape and control sequences (DEC/ANSI-compatible) *[bumped 2025-09-29]*
 
 📁 [B-tree](https://github.com/radekm/btree) - B-tree that can serve as a map or set *[bumped 2025-10-04]*

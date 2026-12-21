@@ -126,6 +126,10 @@ If you have something you feel could be interesting to share with the rest of th
 
 📁 [C3-JNI](https://github.com/DeusSixik/c3-jni) - JNI bindings for C3 *[bumped 2026-09-26]*
 
+📁 [t2xnet](https://github.com/T2xSoft/t2xnet) - Networking library for C3: UDP, TCP, HTTP/HTTPS, WebSocket, TLS, DNS, Unix sockets *[bumped 2026-12-21]*
+
+📁 [discord.c3l](https://github.com/T2xSoft/discord.c3l) - Discord bot library for C3, built on t2xnet *[bumped 2026-12-21]*
+
 ### Applications
 
 ⭐ [Sam J Kennedy's Gameboy emulator](https://github.com/samjkennedy/gbc3) - a GameBoy emulator written in C3 *[bumped 2025-04-17]*
